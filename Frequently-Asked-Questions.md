@@ -1,3 +1,21 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [How do I use these snippets?](#how-do-i-use-these-snippets)
+- [Is it possible to set the default image display size in a post?](#is-it-possible-to-set-the-default-image-display-size-in-a-post)
+- [Is it possible to limit the length of the imported posts?](#is-it-possible-to-limit-the-length-of-the-imported-posts)
+- [Is it possible to set the title of the imported posts to the date of the image?](#is-it-possible-to-set-the-title-of-the-imported-posts-to-the-date-of-the-image)
+- [Can I save my own post-meta fields for each post?](#can-i-save-my-own-post-meta-fields-for-each-post)
+- [Is it possible to automatically center align the imported images?](#is-it-possible-to-automatically-center-align-the-imported-images)
+- [Can I remove the text from the excerpt field?](#can-i-remove-the-text-from-the-excerpt-field)
+- [Is it possible to store the location data in the recommended WordPress GPS coordinates format/standard?](#is-it-possible-to-store-the-location-data-in-the-recommended-wordpress-gps-coordinates-formatstandard)
+- [Is it possible to modify where the instagram meta data is stored?](#is-it-possible-to-modify-where-the-instagram-meta-data-is-stored)
+- [Is it possible to embed the imported videos with WordPress native video player, instead of the Instagram embed?](#is-it-possible-to-embed-the-imported-videos-with-wordpress-native-video-player-instead-of-the-instagram-embed)
+- [??](#)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ### How do I use these snippets?
 * Below are some common requests, and some helper snippets to accomplish them. To install these gists, download the gist from github, unzip, and copy the `.php` file inside to your site's `wp-content/mu-plugins` directory. If you do not have the `mu-plugins` directory, simply create it. For more information, [read this post](https://gregrickaby.com/2013/10/create-mu-plugin-for-wordpress/).
 
