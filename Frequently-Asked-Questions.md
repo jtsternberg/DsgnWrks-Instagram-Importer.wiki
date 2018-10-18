@@ -60,7 +60,7 @@ That is a filter on the $size parameter passed to `wp_get_attachment_image_src()
 
 ### I created a user & the options disappear on saving?
 
-* This isn't exactly a "frequently" asked question, but if it's something you are experiencing, you may want to try to remove the "&rarr;" from the default content field. See [https://wordpress.org/support/topic/created-user-options-disappear-on-saving/](https://wordpress.org/support/topic/created-user-options-disappear-on-saving/).
+* This isn't exactly a "frequently" asked question, but if it's something you are experiencing, you may want to try to remove the `&rArr;` from the default content field. See [https://wordpress.org/support/topic/created-user-options-disappear-on-saving/](https://wordpress.org/support/topic/created-user-options-disappear-on-saving/).
 
 ### ??
 
