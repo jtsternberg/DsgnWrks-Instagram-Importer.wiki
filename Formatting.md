@@ -6,7 +6,7 @@ Add the imported Instagram data using these custom tags:
 - `**insta-text**` - The Instagram caption
 - `**insta-image**` - The Instagram image tag
 - `**insta-link**` - The Instagram image source url
-- `**insta-embed-image**` - The Instagram image embed for this post (use instead of **insta-image**)
+- `**insta-embed-image**` - The Instagram image embed for this post (use instead of `**insta-image**`)
 - `**insta-embed-video**` - The Instagram video embed for this post
 - `**insta-image-link**` - The link to the Instagram post
 - `**insta-location**` - The location where the photo was taken.
