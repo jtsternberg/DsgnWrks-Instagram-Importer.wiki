@@ -17,11 +17,19 @@ Or use these conditional tags:
 - `[if-insta-text]Photo Caption: **insta-text**[/if-insta-text]`
 - `[if-insta-location]Photo taken at: **insta-location**[/if-insta-location]`
 
+**Condtionally add markup based on the Instagram media type.**
+
+- `[if-insta-type-image]<a href="**insta-link**" target="_blank">**insta-image**</a>[/if-insta-type-image]`
+- `[if-insta-type-carousel][gallery link="file" size="large"][/if-insta-type-carousel]`
+- `[if-insta-type-video]**insta-embed-video**[/if-insta-type-video]`
+
 
 The default template used for the imported Post Content is:
 
 ```html
-<p><a href="**insta-link**" target="_blank">**insta-image**</a></p>
+[if-insta-type-image]<p><a href="**insta-link**" target="_blank">**insta-image**</a></p>[/if-insta-type-image]
+[if-insta-type-carousel][gallery link="file" size="large"][/if-insta-type-carousel]
+[if-insta-type-video]**insta-embed-video**[/if-insta-type-video]
 <p>Instagram filter used: **insta-filter**</p>
 [if-insta-location]<p>Photo taken at: **insta-location**</p>[/if-insta-location]
 <p><a href="**insta-link**" target="_blank">View in Instagram &rArr;</a></p>
