@@ -17,7 +17,7 @@ Or use these conditional tags:
 - `[if-insta-text]Photo Caption: **insta-text**[/if-insta-text]`
 - `[if-insta-location]Photo taken at: **insta-location**[/if-insta-location]`
 
-**Condtionally add markup based on the Instagram media type.**
+Condtionally add markup based on the Instagram media type.
 
 - `[if-insta-type-image]<a href="**insta-link**" target="_blank">**insta-image**</a>[/if-insta-type-image]`
 - `[if-insta-type-carousel][gallery link="file" size="large"][/if-insta-type-carousel]`
